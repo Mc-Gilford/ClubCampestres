@@ -1,0 +1,7 @@
+.env
+.env.*
+.git
+.openai
+node_modules
+*.zip
+*.log
