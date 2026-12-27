@@ -1,9 +1,0 @@
-.env
-.env.*
-!.env.example
-node_modules/
-.openai/
-.preview/
-*.log
-.DS_Store
-data/*.tmp
